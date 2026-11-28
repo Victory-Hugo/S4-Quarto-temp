@@ -1,0 +1,14 @@
+build/
+dist/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+__pycache__/
+
+/main.pdf
+*.synctex.gz
