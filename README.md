@@ -5,6 +5,7 @@
 ## 可用模板
 
 - `ctexart_1`: 中文 XeLaTeX 预印本模板
+- `ctexart_2`: IEEE 风格中文双栏文章模板（纯 LaTeX，支持 ORCID）
 - `cbook_1`: 中文 XeLaTeX 书籍模板（三国演义）
 - `cjcart`: 中文 XeLaTeX 文章模板
 - `CQMU-week-report`: 重医科研周报（进度汇报）XeLaTeX 模板
@@ -16,6 +17,7 @@
 
 ```bash
 quarto use template Victory-Hugo/S4-Quarto-temp/ctexart_1
+quarto use template Victory-Hugo/S4-Quarto-temp/ctexart_2
 quarto use template Victory-Hugo/S4-Quarto-temp/cbook_1
 quarto use template Victory-Hugo/S4-Quarto-temp/cjcart
 quarto use template Victory-Hugo/S4-Quarto-temp/CQMU-week-report
@@ -28,6 +30,8 @@ quarto use template Victory-Hugo/S4-Quarto-temp/beamer_white_simple
 ```bash
 quarto render <你的文件名>.qmd --to pdf
 ```
+
+`ctexart_2` 需要华文中宋和 Times New Roman。进入生成的目录后，运行 `latexmk -xelatex template.tex` 编译正文和参考文献。
 
 `letter_1` 使用 LaTeX 编译：进入目录后运行两次 `pdflatex main.tex`。
 

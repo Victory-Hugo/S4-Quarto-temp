@@ -1,0 +1,55 @@
+% !TeX program = xelatex
+% !BIB program = bibtex
+\documentclass[journal,twoside,web]{ieeecolor}
+\usepackage{generic}
+
+\begin{document}
+\title{从散点图读取磁化曲线：图表报告示例}
+\author{\raisebox{-3mm}[\height][\depth]{Lintao Luo\,\orcidlink{0009-0001-5790-4866}}}
+\maketitle
+
+\begin{abstract}
+磁化曲线可以显示磁化强度随外加磁场变化的趋势。本文以模板中的散点图为例，读取三个等间距场强下的磁化强度。两个相邻区间内，磁化强度分别增加约 1.6 和 1.4~kA/m。这个差异说明，整条曲线持续上升时，局部增幅仍可有所变化。
+\end{abstract}
+
+\begin{IEEEkeywords}
+磁化曲线，散点图，图像读数
+\end{IEEEkeywords}
+
+\section{引言}
+读者可以从散点的位置判断响应量如何随自变量变化~\cite{cleveland1984}。但曲线在纸面上显得多陡，还取决于坐标轴的比例~\cite{cleveland1987}。本文用一条磁化曲线说明，怎样通过几个可核对的读数来描述增幅的变化。
+
+\section{方法}
+图~\ref{fig:magnetization} 的横轴表示外加磁场 $H$，纵轴表示磁化强度 $M$。我们选取横坐标约为 3.1、4.0 和 4.9 的三个散点，按点中心估读纵坐标，保留一位小数。两个区间的场强跨度相同，因此可直接比较磁化强度的增量。
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.93\columnwidth]{fig1.png}
+  \caption{外加磁场与磁化强度的关系。黑点为原模板图中的数据点，表~\ref{tab:readings} 列出其中三个点的近似坐标。}
+  \label{fig:magnetization}
+\end{figure}
+
+\section{结果}
+在图示范围内，磁化强度随场强上升。表~\ref{tab:readings} 中，前一段的磁化强度从 11.4 增至 13.0~kA/m，后一段进一步增至 14.4~kA/m。相同场强跨度下，后一段的增幅略小。
+
+\begin{table}[!ht]
+  \centering
+  \caption{从散点图估读的场强与磁化强度}
+  \label{tab:readings}
+  \begin{tabular}{cc}
+    \hline
+    $H$ ($10^{4}$~A/m) & $M$ (kA/m) \\
+    \hline
+    3.1 & 11.4 \\
+    4.0 & 13.0 \\
+    4.9 & 14.4 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\section{讨论}
+图中最右侧的点仍在上升，仅凭这一段曲线难以判断材料何时达到磁饱和。图幅和网格间距会影响读数精度~\cite{heer2010}。若要定量比较两个区间的斜率，应使用原始测量值，并通过重复测量估计不确定性。
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
