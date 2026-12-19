@@ -2233,19 +2233,19 @@
 \if@myimage
 \ifdim \width > 255pt
 {\strut #1\color{black}}\\ {\footnotesize\scshape 
-\if\boldmath #2\color{black}\null\else\strut\stupiddouble{\boldmath #2\color{black}\normalcolor}\fi}
+\if\boldmath #2\color{black}\null\else\strut\stupiddouble{#2\color{black}\normalcolor}\fi}
 \else
 {\strut #1\color{black}}\\ {\footnotesize\scshape 
-\if\boldmath #2\color{black}\null\else\strut\stupidsingle{\boldmath #2\color{black}\normalcolor}\fi}
+\if\boldmath #2\color{black}\null\else\strut\stupidsingle{#2\color{black}\normalcolor}\fi}
 \fi
 \else
 %%%
 \ifdim \width > 255pt
 {\strut #1}\\ {\footnotesize\scshape 
-\if\boldmath #2\null\else\strut\stupiddouble{\boldmath #2\color{black}}\fi}
+\if\boldmath #2\null\else\strut\stupiddouble{#2\color{black}}\fi}
 \else
 {\strut #1}\\ {%\footnotesize\scshape 
-\if\boldmath #2\null\else\strut\stupidsingle{\boldmath #2\color{black}}\fi}
+\if\boldmath #2\null\else\strut\stupidsingle{#2\color{black}}\fi}
 \fi
 %%%
 \fi
@@ -2255,11 +2255,11 @@
 \else
 \@IEEEfigurecaptionsepspace% V1.6 was a hard coded 5pt
 % 3/2001 use footnotesize, not small; use two nonbreaking spaces, not one
-\setbox\@tempboxa\hbox{\footnotesize #1.\color{black}\normalcolor~~\sf\boldmath #2}%
+\setbox\@tempboxa\hbox{\footnotesize #1.\color{black}\normalcolor~~\sf #2}%
 \ifdim \wd\@tempboxa >\hsize%
 % if caption is longer than a line, let it wrap around
 \setbox\@tempboxa\hbox{\footnotesize #1.\color{black}\normalcolor~~ }%
-\parbox[t]{\hsize}{\footnotesize \noindent\unhbox\@tempboxa\sf\boldmath #2}%
+\parbox[t]{\hsize}{\footnotesize \noindent\unhbox\@tempboxa\sf #2}%
 % if caption is shorter than a line,
 % allow user to control short figure caption justification (left or center)
 \else%
